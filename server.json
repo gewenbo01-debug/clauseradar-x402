@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/clauseradar-x402",
+  "description": "Deterministic MSA, NDA, SaaS Terms & AI-training contract red-flag analyzer + redline generator + x402.",
+  "version": "1.0.0",
+  "websiteUrl": "https://clauseradar.psyverse.fun",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/clauseradar-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://clauseradar.psyverse.fun/mcp"
+    }
+  ]
+}

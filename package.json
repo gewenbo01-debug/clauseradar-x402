@@ -1,0 +1,29 @@
+{
+  "name": "clauseradar-x402",
+  "version": "1.0.0",
+  "description": "Deterministic Contract, MSA, NDA & AI-Terms Red-Flag Analyzer + Copy-Paste Redline Counter-Clauses (Shareable Reports, SVG Badges, CLI, Remote MCP & $0.02 x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "clauseradar-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "contract-analyzer",
+    "msa-red-flags",
+    "nda-checker",
+    "ai-terms-audit",
+    "redline-clauses",
+    "freelance-contract",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
