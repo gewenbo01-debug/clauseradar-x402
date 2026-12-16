@@ -1,5 +1,7 @@
 # ClauseRadar x402 · 合同条款与 AI 协议红线扫描仪
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-clauseradar-x402-1a2adc50/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-clauseradar-x402-1a2adc50)
+
 Deterministic 15-rule Contract, MSA, NDA & AI-Terms Red-Flag Analyzer with copy-paste Redline Counter-Clauses, Shareable SSR Reports, SVG Badges, Local CLI (`--stdio`), Remote MCP, and x402 Base USDC (`$0.02`).
 
 ## Links
